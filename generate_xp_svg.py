@@ -221,12 +221,13 @@ def build_svg(calendar: dict, username: str) -> str:
              L {wx + 1} {wy + titlebar_height} Z"
           fill="url(#xpTitlebar)"/>
 
-    <!-- Tiny Window Icon -->
-    <rect x="{wx + 9}" y="{wy + 8}" width="12" height="12" rx="1" fill="#ECE9D8" stroke="#0038A8" stroke-width="0.8"/>
-    <rect x="{wx + 11}" y="{wy + 10}" width="3" height="3" fill="#40C463"/>
-    <rect x="{wx + 16}" y="{wy + 10}" width="3" height="3" fill="#216E39"/>
-    <rect x="{wx + 11}" y="{wy + 15}" width="3" height="3" fill="#9BE9A8"/>
-    <rect x="{wx + 16}" y="{wy + 15}" width="3" height="3" fill="#40C463"/>
+    <!-- Windows XP Flag Icon -->
+    <g transform="translate({wx + 8}, {wy + 7}) scale(0.85)">
+      <path d="M1 3 C3.5 1.5, 6 1.5, 8 3 L7.5 8 C5.5 6.5, 3 6.5, 0.5 8 Z" fill="#F25022"/>
+      <path d="M9 3.2 C11 4.6, 13.5 4.6, 16 3 L15.5 8 C13 9.6, 10.5 9.6, 8.5 8.2 Z" fill="#7FBA00"/>
+      <path d="M0.5 9 C3 7.5, 5.5 7.5, 7.5 9 L7 14 C5 12.5, 2.5 12.5, 0 14 Z" fill="#00A4EF"/>
+      <path d="M8.5 9.2 C10.5 10.6, 13 10.6, 15.5 9 L15 14 C12.5 15.6, 10 15.6, 8 14.2 Z" fill="#FFB900"/>
+    </g>
 
     <!-- Window Title -->
     <text x="{wx + 27}" y="{wy + 18}" font-family="Tahoma, Arial, sans-serif"
