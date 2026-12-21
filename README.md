@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Windows XP Contribution Graph](./xp-contributions.svg)
+
 <!--
 **xavmamp/xavmamp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
