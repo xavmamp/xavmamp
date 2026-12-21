@@ -32,4 +32,4 @@
 ---
 
 ### 📫 Connect
-- **GitHub:** [@xavmamp](https://github.com/xavmamp)
+- **LinkedIn:** [@xavier-mampouya](https://www.linkedin.com/in/xavier-mampouya)
