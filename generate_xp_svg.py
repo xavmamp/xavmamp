@@ -1,3 +1,4 @@
+import base64
 import datetime
 import json
 import os
@@ -7,6 +8,7 @@ import urllib.request
 GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
 USERNAME = os.environ["USERNAME"]
 OUTPUT_FILE = "xp-contributions.svg"
+LOGO_FILE = "xp-logo.png"
 
 GRAPHQL_QUERY = """
 query($userName: String!) {
@@ -64,6 +66,11 @@ def get_xp_color(count: int) -> str:
     if count <= 9:
         return "#30A14E"
     return "#216E39"
+
+
+def load_logo_base64(path: str) -> str:
+    with open(path, "rb") as f:
+        return base64.b64encode(f.read()).decode("ascii")
 
 
 def build_svg(calendar: dict, username: str) -> str:
@@ -175,6 +182,8 @@ def build_svg(calendar: dict, username: str) -> str:
     max_x = close_x - 21
     min_x = max_x - 21
 
+    logo_b64 = load_logo_base64(LOGO_FILE)
+
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{svg_width}" height="{svg_height}" viewBox="0 0 {svg_width} {svg_height}">
   <defs>
     <!-- XP Luna Blue Titlebar Gradient -->
@@ -221,16 +230,12 @@ def build_svg(calendar: dict, username: str) -> str:
              L {wx + 1} {wy + titlebar_height} Z"
           fill="url(#xpTitlebar)"/>
 
-    <!-- Windows XP Flag Icon -->
-    <g transform="translate({wx + 8}, {wy + 7}) scale(0.85)">
-      <path d="M1 3 C3.5 1.5, 6 1.5, 8 3 L7.5 8 C5.5 6.5, 3 6.5, 0.5 8 Z" fill="#F25022"/>
-      <path d="M9 3.2 C11 4.6, 13.5 4.6, 16 3 L15.5 8 C13 9.6, 10.5 9.6, 8.5 8.2 Z" fill="#7FBA00"/>
-      <path d="M0.5 9 C3 7.5, 5.5 7.5, 7.5 9 L7 14 C5 12.5, 2.5 12.5, 0 14 Z" fill="#00A4EF"/>
-      <path d="M8.5 9.2 C10.5 10.6, 13 10.6, 15.5 9 L15 14 C12.5 15.6, 10 15.6, 8 14.2 Z" fill="#FFB900"/>
-    </g>
+    <!-- Windows XP Logo Image -->
+    <image x="{wx + 7}" y="{wy + 6}" width="16" height="16"
+           href="data:image/png;base64,{logo_b64}"/>
 
     <!-- Window Title -->
-    <text x="{wx + 27}" y="{wy + 18}" font-family="Tahoma, Arial, sans-serif"
+    <text x="{wx + 28}" y="{wy + 18}" font-family="Tahoma, Arial, sans-serif"
           font-size="12" font-weight="bold" fill="#FFFFFF"
           style="text-shadow: 1px 1px #002D96;">{username} - GitHub Contributions.exe</text>
 
