@@ -2,17 +2,34 @@
 
 ![Windows XP Contribution Graph](./xp-contributions.svg)
 
-<!--
-**xavmamp/xavmamp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🖥️ System Info
+- **Role:** Retro computer hippie & software builder
+- **Philosophy:** Make software simple again
+- **Vibe:** Windows XP nostalgic (Luna theme > everything)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📂 Featured Projects
+
+| Project | Description |
+| :--- | :--- |
+| **[xp-style-portfolio](https://github.com/xavmamp/xp-style-portfolio)** | My CV as a desktop mini-program (Luna) styled like a Windows XP "System Properties" window. Built with Tauri, HTML, CSS, and JavaScript. |
+| **[classic-facebook](https://github.com/xavmamp/classic-facebook)** | Userscript that restores the classic 2010 Facebook look. |
+| **[where-the-button](https://github.com/xavmamp/where-the-button)** | Screenshot-backed micro-guides showing where buried buttons, toggles, and settings actually live. |
+
+---
+
+### 🛠️ Tech Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=black)
+
+---
+
+### 📫 Connect
+- **GitHub:** [@xavmamp](https://github.com/xavmamp)
