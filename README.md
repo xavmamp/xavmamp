@@ -4,10 +4,17 @@
 
 ---
 
-### 🖥️ System Info
+### 🖥️ System Properties
 - **Role:** Retro computer hippie & software builder
-- **Philosophy:** Make software simple again
+- **Philosophy:** Make Apps Simple Again (MASA)
 - **Vibe:** Windows XP nostalgic (Luna theme > everything)
+
+---
+
+### 🤖 AI & Language
+- **LLMs:** Training, evaluating and refining language models at Invisible Technologies.
+- **NLP:** Text and speech annotation, transcription and AI dataset validation at Amazon.
+- **Languages:** Native French, advanced English. Professional interpretation experience.
 
 ---
 
@@ -15,9 +22,9 @@
 
 | Project | Description |
 | :--- | :--- |
-| **[xp-style-portfolio](https://github.com/xavmamp/xp-style-portfolio)** | My CV as a desktop mini-program (Luna) styled like a Windows XP "System Properties" window. Built with Tauri, HTML, CSS, and JavaScript. |
-| **[classic-facebook](https://github.com/xavmamp/classic-facebook)** | Userscript that restores the classic 2010 Facebook look. |
-| **[where-the-button](https://github.com/xavmamp/where-the-button)** | Screenshot-backed micro-guides showing where buried buttons, toggles, and settings actually live. |
+| **[xp-style-portfolio](https://github.com/xavmamp/xp-style-portfolio)** | My CV as a desktop mini-program (Luna) styled like a Windows XP "System Properties" window. Built with Tauri, HTML, CSS, and JavaScript |
+| **[classic-facebook](https://github.com/xavmamp/classic-facebook)** | Userscript that restores the classic 2010 Facebook look |
+| **[where-the-button](https://github.com/xavmamp/where-the-button)** | Screenshot-backed micro-guides showing where buried buttons, toggles, and settings actually live |
 
 ---
 
