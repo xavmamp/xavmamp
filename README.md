@@ -22,7 +22,7 @@
 
 | Project | Description |
 | :--- | :--- |
-| **[xp-style-portfolio](https://github.com/xavmamp/xp-style-portfolio)** | My CV as a desktop mini-program (Luna) styled like a Windows XP "System Properties" window. Built with Tauri, HTML, CSS, and JavaScript |
+| **[xp-style-portfolio](https://github.com/xavmamp/xp-style-portfolio)** | Your CV as a desktop mini-program (Luna) styled like a Windows XP "System Properties" window. Built with Tauri, HTML, CSS and JavaScript |
 | **[classic-facebook](https://github.com/xavmamp/classic-facebook)** | Userscript that restores the classic 2010 Facebook look |
 | **[where-the-button](https://github.com/xavmamp/where-the-button)** | Screenshot-backed micro-guides showing where buried buttons, toggles, and settings actually live |
 
