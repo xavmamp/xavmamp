@@ -15,8 +15,6 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Fetch descriptions
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/sync_featured.py
 
       - name: Commit changes
@@ -29,4 +27,3 @@ jobs:
           fi
           git commit -m "chore: sync featured project descriptions"
           git push
-          
