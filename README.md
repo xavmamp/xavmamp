@@ -14,9 +14,9 @@
 ---
 
 ### 🤖 AI & Language
-- **LLMs:** Training, evaluating and refining language models at Invisible Technologies.
-- **NLP:** Text and speech annotation, transcription and AI dataset validation at Amazon.
-- **Languages:** Native French, advanced English. Professional interpretation experience.
+- **LLMs:** Training, evaluating and refining language models
+- **NLP:** Text and speech annotation, transcription and AI dataset validation
+- **Languages:** Professional interpretation experience
 
 ---
 
