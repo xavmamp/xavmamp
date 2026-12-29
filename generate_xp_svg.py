@@ -2,6 +2,7 @@ import base64
 import datetime
 import json
 import os
+import sys
 import urllib.error
 import urllib.request
 
@@ -29,7 +30,7 @@ query($userName: String!) {
 """
 
 
-def fetch_contributions(username: str, token: str) -> dict:
+def fetch_contributions(username: str, token: str, fallback_token: str = "") -> dict:
     payload = json.dumps(
         {"query": GRAPHQL_QUERY, "variables": {"userName": username}}
     ).encode("utf-8")
@@ -48,6 +49,9 @@ def fetch_contributions(username: str, token: str) -> dict:
         with urllib.request.urlopen(req) as resp:
             data = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
+        if e.code == 401 and fallback_token and fallback_token != token:
+            print("Metrics token rejected; retrying with the Actions token.", file=sys.stderr)
+            return fetch_contributions(username, fallback_token)
         raise RuntimeError(f"GitHub API HTTP {e.code}: {e.read().decode()}") from e
 
     if "errors" in data:
@@ -274,7 +278,9 @@ def build_svg(calendar: dict, username: str) -> str:
 
 
 def main() -> None:
-    calendar = fetch_contributions(USERNAME, GITHUB_TOKEN)
+    calendar = fetch_contributions(
+        USERNAME, GITHUB_TOKEN, os.environ.get("GITHUB_FALLBACK_TOKEN", "")
+    )
     svg = build_svg(calendar, USERNAME)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write(svg)
