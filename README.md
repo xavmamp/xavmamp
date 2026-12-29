@@ -2,8 +2,6 @@
 
 ![Windows XP Contribution Graph](./xp-contributions.svg)
 
-The graph uses `METRICS_TOKEN` when configured. If GitHub rejects it, the workflow falls back to the Actions token; renew `METRICS_TOKEN` to restore access to private contribution counts.
-
 > **A quick note on the demos:** My Windows system is customized with the classic Luna theme, so the screenshots across my repositories feature soft blue window chrome, classic title bars, and Windows XP-style panels. Because this theme is applied at the OS level, it appears across all windows and applications. If you're running standard Windows, your interface will simply keep its modern borders while everything inside works the same.
 
 ---
